@@ -1,0 +1,282 @@
+*{
+    box-sizing:border-box;
+}
+
+
+body{
+
+    margin:0;
+    padding:0;
+    background:#f2f2f2;
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+
+
+.invoice-container{
+
+    width:800px;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+
+    border:1px solid #ccc;
+
+}
+
+
+
+.company{
+
+    text-align:center;
+    border-bottom:2px solid #000;
+    padding-bottom:15px;
+
+}
+
+
+
+.company h2{
+
+    font-size:28px;
+    margin:0 0 10px 0;
+
+}
+
+
+
+.company p{
+
+    font-size:14px;
+    line-height:22px;
+
+}
+
+
+
+
+
+
+.info-table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+
+}
+
+
+
+.info-table td{
+
+    width:50%;
+    border:1px solid #000;
+    padding:12px;
+    vertical-align:top;
+
+}
+
+
+
+
+
+
+
+.product-table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+
+}
+
+
+
+.product-table th{
+
+    background:#e5e5e5;
+    border:1px solid #000;
+
+    padding:12px;
+
+    text-align:center;
+
+}
+
+
+
+.product-table td{
+
+    border:1px solid #000;
+
+    padding:10px;
+
+    text-align:center;
+
+}
+
+
+
+
+
+.product-table td:first-child{
+
+    text-align:left;
+
+}
+
+
+
+
+
+
+.total-table{
+
+    width:45%;
+    margin-left:auto;
+    margin-top:20px;
+
+    border-collapse:collapse;
+
+}
+
+
+
+.total-table td,
+.total-table th{
+
+    border:1px solid #000;
+    padding:10px;
+
+}
+
+
+
+.total-table td:last-child,
+.total-table th:last-child{
+
+    text-align:right;
+
+}
+
+
+
+
+.total-table th{
+
+    font-size:16px;
+
+}
+
+
+
+
+
+.thank{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+
+.invoice-buttons{
+
+    text-align:center;
+
+    margin-top:30px;
+
+}
+
+
+
+
+
+.invoice-buttons button,
+.invoice-buttons a{
+
+
+    display:inline-block;
+
+    padding:10px 18px;
+
+    margin:5px;
+
+
+    background:#222;
+
+    color:white;
+
+
+    text-decoration:none;
+
+    border:none;
+
+    border-radius:5px;
+
+
+    cursor:pointer;
+
+    font-size:15px;
+
+
+}
+
+
+
+
+.invoice-buttons button:hover,
+.invoice-buttons a:hover{
+
+
+    background:#555;
+
+
+}
+
+
+
+
+
+
+@media print{
+
+
+body{
+
+    background:white;
+
+}
+
+
+
+.invoice-container{
+
+    width:100%;
+    margin:0;
+    border:none;
+
+}
+
+
+
+.invoice-buttons{
+
+    display:none;
+
+}
+
+
+
+}
