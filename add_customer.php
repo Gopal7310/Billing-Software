@@ -13,8 +13,7 @@ if(!isset($_SESSION['admin_id'])){
 if(isset($_POST['add'])){
 
 
-$name = $_POST['name'];
-$mobile = $_POST['mobile'];
+$name = $_POST['name'];mobile = $_POST['mobile'];
 $email = $_POST['email'];
 $address = $_POST['address'];
 
